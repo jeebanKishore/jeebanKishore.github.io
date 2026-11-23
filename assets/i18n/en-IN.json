@@ -2141,6 +2141,8 @@
         "showPanicAlertBoxHint": "When enabled, renders a prominent red emergency notification box at top of report when results breach critical panic limits (hidden by default to save page space)",
         "displayCalculatedAnalyte": "Show Calculated Analyte Hash (#)",
         "displayCalculatedAnalyteHint": "When enabled, displays '#' marker next to calculated analyte values on report preview and download (hidden by default)",
+        "repeatPatientBandOnAllPages": "Repeat Patient Band on All Pages",
+        "repeatPatientBandOnAllPagesHint": "When enabled, repeats patient demographics band at the top of every report page (Page 2, 3, etc.) for multi-page lab reports",
         "images": "Images",
         "labLogo": "Lab Logo (PNG / JPG)",
         "removeLogo": "Remove logo",
