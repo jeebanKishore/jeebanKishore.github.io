@@ -21,7 +21,8 @@
       "fr": "Français",
       "ja": "日本語",
       "ar": "العربية"
-    }
+    },
+    "close": "Close"
   },
   "navigation": {
     "portfolio": "Portfolio",
@@ -673,7 +674,8 @@
       "modified": "Modified",
       "inline-diff-mobile-view": "Inline Diff (Mobile View)",
       "please-provide-json-to-compare": "Please provide JSON to compare",
-      "fatal-error-processing-json": "Fatal error processing JSON"
+      "fatal-error-processing-json": "Fatal error processing JSON",
+      "paste-json-to-compare": "Upload or paste two JSON documents to compare."
     },
     "svg-sticker-effect": {
       "sticker-studio-configuration": "Sticker Studio Configuration",
@@ -932,7 +934,9 @@
       "color-analysis": "Color Analysis",
       "edge-detection": "Edge Detection",
       "path-generation": "Path Generation",
-      "optimization": "Optimization"
+      "optimization": "Optimization",
+      "engine-ready": "Engine Ready (WASM)",
+      "initializing": "Initializing..."
     },
     "screen-recorder": {
       "screen-recorder": "Screen Recorder",
@@ -1051,7 +1055,10 @@
       "text-payload": "Text Payload",
       "clear-search": "Clear search",
       "match": "Match",
-      "no-matches": "No matches found for \"{{query}}\""
+      "no-matches": "No matches found for \"{{query}}\"",
+      "search": "Search",
+      "stats": "Statistics",
+      "total-nodes": "Total Nodes"
     },
     "meme-generator": {
       "download-meme-png": "Download Meme (PNG)",
@@ -1170,7 +1177,8 @@
       "rich-document": "Rich Document",
       "rich-document-description": "Headings, colors, lists, and quotes",
       "dirty-word-paste": "Dirty Word Paste",
-      "dirty-word-paste-description": "Office XML, mso styles & XSS stripping"
+      "dirty-word-paste-description": "Office XML, mso styles & XSS stripping",
+      "document-metrics": "Document Metrics"
     },
     "wordart": {
       "title": "WordArt Studio",
@@ -1546,7 +1554,10 @@
       "document-metrics": "Document Metrics",
       "ast-statistics": "AST structural statistics",
       "structure-overview": "Structure Overview",
-      "match": "Match"
+      "match": "Match",
+      "search": "Search",
+      "stats": "Statistics",
+      "total-nodes": "Total Nodes"
     },
     "webgl-json-viewer": {
       "json-visualizer-settings": "JSON Visualizer Settings",
@@ -1608,7 +1619,25 @@
       "zoom-level": "Zoom Level",
       "matches": "Matches",
       "gpu-pipeline-overview": "GPU Pipeline Overview",
-      "no-search-matches": "No matches found for \"{{query}}\""
+      "no-search-matches": "No matches found for \"{{query}}\"",
+      "clear-search": "Clear search",
+      "format": "Format",
+      "json-input": "JSON Input",
+      "load-into-webgl": "Load into WebGL Scene",
+      "minify": "Minify",
+      "paste-json-placeholder": "Paste JSON text here...",
+      "remove-uploaded-file": "Remove uploaded file",
+      "search": "Search",
+      "search-hint-message": "Type in the search field to locate keys, string values, or nested paths across the graph.",
+      "settings": "Settings",
+      "stat-camera": "Continuous 60FPS perspective camera with frictionless orbit/pan and mousewheel zooming.",
+      "stat-canvas-overlay": "Crisp 2D text canvas overlay for node labels and metadata.",
+      "stat-minimap": "Interactive minimap viewport with real-time frustum preview.",
+      "stat-webgl-draw": "WebGL2 instanced geometry draw calls for massive graph scale.",
+      "stats": "Statistics",
+      "theme-matrix-desc": "High-contrast neon green matrix terminal",
+      "theme-standard-desc": "Standard obsidian dark theme with syntax highlighting",
+      "theme-sunset-desc": "Vibrant warm sunset gradient palette"
     },
     "halftone": {
       "title": "Halftone Editor",
@@ -1671,12 +1700,14 @@
       "draw-background": "Draw Background",
       "filled-shape": "Filled Shape",
       "export-svg": "Export SVG",
-      "upload-an-image-to-generate-a-vector-halftone-pattern": "Upload an image to generate a vector halftone pattern."
+      "upload-an-image-to-generate-a-vector-halftone-pattern": "Upload an image to generate a vector halftone pattern.",
+      "generating": "Generating..."
     },
     "common": {
       "close": "Close",
       "dismiss": "Dismiss",
-      "ok": "OK"
+      "ok": "OK",
+      "reset-complete": "Reset complete"
     },
     "dashboard": {
       "welcome-to-my-project-lab": "Welcome to My Project Lab",
@@ -2270,7 +2301,10 @@
         "welcomeTitle": "Welcome to Pathology Lab!",
         "welcomeText": "Please configure your lab profile below. These details will be printed on all diagnostic reports. You can update them anytime using the settings icon.",
         "footerHint": "Configure letterhead branding, contact details, custom tests & backups",
-        "done": "Done"
+        "done": "Done",
+        "confirmRestore": "Yes, Restore All Data",
+        "restoreBackupTitle": "Restore Entire Backup?",
+        "restoreWarning": "Restoring this backup will replace ALL current pathology lab records, patient reports, and configuration. An automatic rollback snapshot will be created before restoring."
       },
       "testPicker": {
         "searchLabel": "Search tests or analytes (Press /)",
@@ -2406,6 +2440,11 @@
           "message": "You have entered patient details or test results that have not been saved to history yet. Starting a new report will discard these changes.",
           "confirm": "Clear & New",
           "cancel": "Keep Editing"
+        },
+        "unsavedChanges": {
+          "continue": "Load Patient Report",
+          "message": "You have unsaved changes in your current report sheet. Loading this backup patient will replace your current workspace draft. Do you want to continue?",
+          "title": "Unsaved Changes in Current Report"
         }
       },
       "invoice": {
@@ -2447,7 +2486,17 @@
         "computerGenerated": "* Computer-generated tax invoice & cash receipt.",
         "feesNonRefundable": "* Fees once paid are non-refundable.",
         "authorizedSignatory": "Authorized Signatory",
-        "diagnosticLaboratory": "Diagnostic Laboratory"
+        "diagnosticLaboratory": "Diagnostic Laboratory",
+        "allCleared": "All investigation fees have been cleared.",
+        "customPriceTag": "Custom",
+        "discountLabel": "Discount",
+        "investigationsPricing": "Investigations & Custom Pricing",
+        "noInvestigationsDesc": "Select at least one diagnostic test panel in the Tests tab to generate an itemized invoice.",
+        "noInvestigationsTitle": "No Investigations Selected",
+        "noInvoiceSheet": "No Active Invoice",
+        "recordCta": "Record Payment of {{amount}}",
+        "resetToDefault": "Reset to standard catalog price ({{price}})",
+        "selectTestsHint": "Select tests in the Tests tab to preview and print the tax invoice receipt."
       },
       "notifications": {
         "cannotPrint": "Cannot print yet. Please enter patient details and at least one result.",
@@ -2497,7 +2546,9 @@
         "closeHistory": "Close history dialog",
         "savedCountSingular": "{{count}} saved report in local storage",
         "savedCountPlural": "{{count}} saved reports in local storage",
-        "close": "Close"
+        "close": "Close",
+        "thisMonth": "Past 30 Days",
+        "thisWeek": "Past 7 Days"
       },
       "backupLoader": {
         "title": "Browse & Load Backup Patients",
@@ -2512,7 +2563,8 @@
         "openInEditor": "Open in Editor",
         "restoreFull": "Restore Entire Backup",
         "restoringFull": "Restoring...",
-        "importing": "Importing..."
+        "importing": "Importing...",
+        "importSelectedBtn": "Import Selected ({{count}})"
       },
       "storageReminder": {
         "weeklyTitle": "Weekly Lab Backup Recommended",
@@ -2648,6 +2700,9 @@
         "calculatedResult": "Calculated analyte result",
         "customReference": "Custom laboratory reference interval",
         "sampleType": "Sample type"
+      },
+      "patient": {
+        "patientDemographics": "Patient Demographics"
       }
     }
   },
