@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795522419180,
+  "timestamp": 1795528561339,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -841,7 +841,7 @@
     "/assets/ime/rules/zh-latn-pinyin-transliteration.json": "13af9bc9a823f7a4217305d390e8a4dc2faabb10",
     "/assets/opencv/opencv.js": "e456e19ea6afb584eed928636f6cdee53d9972cc",
     "/assets/pdf/pdf.worker.min.mjs": "d26309487edb2619c5cce796088c0c06f0a296d3",
-    "/assets/secure/app-config.enc": "50b67d0dacef9292be50ac7b224f4908d4ef31fa",
+    "/assets/secure/app-config.enc": "3f89f7ee7d17979ce6b4f1f3e35180dd2a2b04ab",
     "/assets/thread-palettes.json": "9846aa5af10165af04a24b7d62c60679870375bb",
     "/assets/tiles.json": "746844dd8089ec75dd68bf1fcbc305eb7c100683",
     "/assets/wasm/clipper2z-utils.wasm": "5af9b2f9cbafebc82dbc1079b1d328ba3b80a8ed",
