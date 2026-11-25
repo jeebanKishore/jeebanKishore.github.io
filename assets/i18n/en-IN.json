@@ -66,7 +66,11 @@
       "introduction": "Introduction",
       "professionalJourney": "Professional journey",
       "skillsAndExpertise": "Skills and expertise",
-      "certificationsAndCredentials": "Certifications and credentials"
+      "certificationsAndCredentials": "Certifications and credentials",
+      "directoryBadge": "Project Lab Directory",
+      "directoryTitle": "Client-Side Engineering Tools & Utilities",
+      "directorySubtitle": "Backed by extensive algorithmic research and benchmark-driven architecture, every tool is thoughtfully crafted to be genuinely useful in real-world workflows. Instead of delegating your data to remote cloud servers or bottlenecking on single-threaded JavaScript, heavy computational tasks—such as image vectorization, diagnostic report rendering, canvas manipulation, and deep JSON parsing—are compiled to high-performance WebAssembly (Wasm) and parallelized across Web Workers. This delivers near-native CPU and GPU acceleration directly inside your browser: 100% private, zero server roundtrips, and fully operational offline.",
+      "exploreAll": "Explore All Projects in Project Lab"
     },
     "timeline": {
       "title": "Professional Journey",

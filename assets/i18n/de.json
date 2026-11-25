@@ -66,7 +66,11 @@
       "introduction": "Einführung",
       "professionalJourney": "Beruflicher Werdegang",
       "skillsAndExpertise": "Fähigkeiten & Fachwissen",
-      "certificationsAndCredentials": "Zertifikate & Auszeichnungen"
+      "certificationsAndCredentials": "Zertifikate & Auszeichnungen",
+      "directoryBadge": "Project Lab Verzeichnis",
+      "directoryTitle": "Clientseitige Engineering-Tools & Dienstprogramme",
+      "directorySubtitle": "Gestützt auf umfassende algorithmische Forschung und leistungsorientierte Architektur ist jedes Werkzeug sorgfältig konzipiert, um in realen Arbeitsabläufen maximalen Nutzen zu bieten. Anstatt vertrauliche Daten an Cloud-Server zu senden oder die Ausführung auf Single-Threaded-JavaScript zu beschränken, werden rechenintensive Aufgaben – wie Bildvektorisierung, Erstellung diagnostischer Berichte, Canvas-Verarbeitung und tiefes JSON-Parsing – in hochperformantes WebAssembly (Wasm) kompiliert und über Web Workers parallelisiert. Dies ermöglicht eine nahezu native CPU- und GPU-Beschleunigung direkt in Ihrem Browser: 100 % privat, ohne Serverabhängigkeiten und vollständig offline nutzbar.",
+      "exploreAll": "Alle Projekte im Project Lab ansehen"
     },
     "timeline": {
       "title": "Beruflicher Werdegang",

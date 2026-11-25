@@ -66,7 +66,11 @@
       "introduction": "Introducción",
       "professionalJourney": "Trayectoria profesional",
       "skillsAndExpertise": "Habilidades y experiencia",
-      "certificationsAndCredentials": "Certificaciones y credenciales"
+      "certificationsAndCredentials": "Certificaciones y credenciales",
+      "directoryBadge": "Directorio de Project Lab",
+      "directoryTitle": "Herramientas y Utilidades de Ingeniería del Lado del Cliente",
+      "directorySubtitle": "Respaldada por una investigación algorítmica profunda y una arquitectura orientada al rendimiento, cada herramienta está diseñada minuciosamente para ser de máxima utilidad en flujos de trabajo reales. En lugar de delegar sus datos confidenciales a servidores en la nube o sobrecargar JavaScript en un solo hilo, las cargas computacionales intensivas (como vectorización de imágenes, generación de informes de diagnóstico, manipulación de lienzo y análisis JSON profundo) se compilan en WebAssembly (Wasm) de alto rendimiento y se paralelizan mediante Web Workers. Esto proporciona una aceleración de CPU y GPU casi nativa directamente en su navegador: 100% privado, sin dependencias de servidor y totalmente operativo sin conexión.",
+      "exploreAll": "Explorar Todos los Proyectos en Project Lab"
     },
     "timeline": {
       "title": "Trayectoria profesional",

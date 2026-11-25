@@ -67,7 +67,11 @@
       "introduction": "个人介绍",
       "professionalJourney": "职业生涯历程",
       "skillsAndExpertise": "技术技能与专长",
-      "certificationsAndCredentials": "专业资质与认证"
+      "certificationsAndCredentials": "专业资质与认证",
+      "directoryBadge": "项目实验室目录",
+      "directoryTitle": "客户端工程工具与实用程序",
+      "directorySubtitle": "基于深入的算法研究与严苛的性能架构，每个工具都经过周密设计，旨在实际工作流中提供极致的实用价值。我们无需将敏感数据上传到远程云端服务器，也无需受制于单线程 JavaScript 的性能瓶颈；图像矢量化、诊断报告生成、Canvas 图像处理和深度 JSON 解析等密集型计算均编译为高性能 WebAssembly (Wasm)，并通过 Web Workers 进行多线程并行处理。这为您在浏览器端直接带来了近乎原生的 CPU 与 GPU 加速体验：100% 隐私保护、零服务器依赖，且完全支持离线运行。",
+      "exploreAll": "在项目实验室中浏览所有项目"
     },
     "timeline": {
       "title": "职业生涯历程",

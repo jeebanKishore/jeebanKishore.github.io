@@ -66,7 +66,11 @@
       "introduction": "自己紹介",
       "professionalJourney": "職務経歴",
       "skillsAndExpertise": "スキルと専門知識",
-      "certificationsAndCredentials": "認定資格および受賞歴"
+      "certificationsAndCredentials": "認定資格および受賞歴",
+      "directoryBadge": "プロジェクトラボ ディレクトリ",
+      "directoryTitle": "クライアントサイド エンジニアリング ツール＆ユーティリティ",
+      "directorySubtitle": "徹底したアルゴリズム研究と性能重視のアーキテクチャに基づき、各ツールは実際のワークフローで最高の実用性を発揮するよう緻密に設計されています。機密データをリモートクラウドサーバーに送信したり、シングルスレッドのJavaScriptに依存したりする代わりに、画像ベクター化、診断レポート生成、Canvas処理、ディープJSONパースなどの負荷の高い計算処理を高性能なWebAssembly（Wasm）にコンパイルし、Web Workersで並列実行します。これにより、ブラウザ上で直接ネイティブに近いCPU/GPUアクセラレーションを実現：100%プライベート、サーバー通信ゼロ、完全オフライン対応です。",
+      "exploreAll": "プロジェクトラボですべてのプロジェクトを見る"
     },
     "timeline": {
       "title": "職務経歴",
