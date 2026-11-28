@@ -1,0 +1,111 @@
+{
+  "projectId": "calculator",
+  "title": "🧮 Graphing Calculator & Computational Studio",
+  "version": 1,
+  "steps": [
+    {
+      "title": "Interactive Curves & Plotting 📈",
+      "description": "Plot Cartesian y=f(x), Parametric x,y(t), and Polar r(θ) curves with smooth continuous rendering.",
+      "substeps": [
+        "Select plot type: Cartesian (y =), Parametric (x,y(t)), or Polar (r(θ)).",
+        "Set custom intervals for parametric curves (t from t0 to t1) or polar curves (θ from θ0 to θ1).",
+        "Toggle curve visibility or pick distinct theme-aware colors for multi-curve overlay.",
+        "Use pointer interactions: Drag to pan, wheel or pinch to zoom, and tap any point on the canvas to inspect coordinates."
+      ]
+    },
+    {
+      "title": "Scientific & Symbolic Math Engine 🔬",
+      "description": "High-precision computational calculator supporting symbolic math, calculus, root finding, and exact forms.",
+      "substeps": [
+        "Evaluate standard and transcendental functions: sin, cos, tan, ln, log, exp, sqrt, abs, and more.",
+        "Perform numerical differentiation via deriv(expr, x0) and definite integration via integral(expr, a, b).",
+        "Solve nonlinear equations numerically using the solve(expr, guess) root solver.",
+        "Work with complex numbers (e.g., 3 + 4i), exact fractional and radical simplifications, and persistent variable assignments (x = 5)."
+      ]
+    },
+    {
+      "title": "Analysis & Curve Metrics 🔍",
+      "description": "Analyze functions across the current viewport to find zeroes, extrema, and intersections.",
+      "substeps": [
+        "Automatically scan visible domains for roots (f(x) = 0) with derivative-jump rejection.",
+        "Locate local minima and maxima using high-precision golden-section search refinement.",
+        "Detect curve intersections across multiple active Cartesian functions.",
+        "Compute and shade the bounded area between curves or between a curve and the x-axis."
+      ]
+    },
+    {
+      "title": "Signal Processing & Transform Studio 🌊",
+      "description": "Analyze signals in both time and frequency domains with Fourier Series, FFT, Bode plots, and complex domain coloring.",
+      "substeps": [
+        "Fourier Synthesis: Approximate square, sawtooth, triangle, and custom periodic waves with harmonic power capture and RMS error calculation.",
+        "Fast Fourier Transform (FFT): Compute magnitude spectrum with configurable sample sizes (N=256 to 4096), windowing (Hann, Hamming, Blackman, Flat Top), and min/max peak preservation.",
+        "Bode Plot Analysis: Evaluate transfer functions H(s), compute magnitude and phase margins, gain crossover (ωgc), and phase crossover (ωpc) frequencies.",
+        "Complex Domain Coloring: Visualize analytic functions f(z) with HSV-mapped magnitude and phase contour shading."
+      ]
+    },
+    {
+      "title": "Formulas, Units & Date Studio 📅",
+      "description": "Ready-to-use business, financial, and engineering solvers alongside unit conversions and date arithmetic.",
+      "substeps": [
+        "Formula Sheets: Financial loan amortization, compound interest, physics mechanics, and geometry calculations with saved inputs.",
+        "Unit Converter: Convert across 14 engineering and metric categories (length, mass, temperature, pressure, energy, etc.).",
+        "Date Studio: Calculate business days with custom holiday exclusions, duration countdowns, date offsets, and timesheet billings."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Zoneless Signal Reactive Architecture ⚡",
+      "description": "Engineered with Angular 22 zoneless change detection and signal primitives. Graph redraws, view updates, and mathematical computations batch automatically with requestAnimationFrame scheduling to prevent unnecessary DOM reflows."
+    },
+    {
+      "title": "High-Performance Hybrid Vector SVG + Canvas 🎨",
+      "description": "Combines responsive SVG vector graphics for razor-sharp grid lines, axes, and interactive curve paths with high-performance HTML5 2D Canvas for dense pixel-level calculations such as complex domain coloring and decimation-based FFT plots."
+    },
+    {
+      "title": "Recursive AST Expression Engine 🧠",
+      "description": "Tokenizer and Pratt parser compile expressions into lightweight abstract syntax trees (ASTs). Supports function compositions, complex number arithmetic, variable scopes, and numerical calculus methods without relying on unsafe eval()."
+    },
+    {
+      "title": "Robust Numerical Analysis Solvers 🎯",
+      "description": "Features 35-step golden-section search for extremum discovery, bisection zero finding with jump rejection for vertical asymptotes, and Simpson's composite rule for accurate numerical quadrature."
+    }
+  ],
+  "tourSteps": [
+    {
+      "targetSelector": "[shell-rail]",
+      "title": "Studio Navigation Rail",
+      "content": "Switch between Functions, Calculator, Formula Sheets, Unit Converter, Date Studio, and Help Documentation.",
+      "placement": "right",
+      "icon": "tab"
+    },
+    {
+      "targetSelector": "[shell-master]",
+      "title": "Expression & Function Studio",
+      "content": "Manage functions Y1..Y9, input mathematical expressions, configure parameters, or run scientific calculations.",
+      "placement": "right",
+      "icon": "tune"
+    },
+    {
+      "targetSelector": "[shell-canvas-header]",
+      "title": "Modes & Analysis Toggles",
+      "content": "Switch canvas tabs between Table, Analysis, Schedule, Fourier, FFT, Complex Domain Γ(z), and Bode Plot.",
+      "placement": "bottom",
+      "icon": "analytics"
+    },
+    {
+      "targetSelector": "[shell-canvas-content]",
+      "title": "Interactive Vector Graph",
+      "content": "Explore curves interactively: pan by dragging, zoom with scroll wheel or pinch, and tap anywhere to trace coordinates.",
+      "placement": "bottom",
+      "icon": "show_chart"
+    },
+    {
+      "targetSelector": "[shell-canvas-footer]",
+      "title": "Status Bar & Active Coordinate",
+      "content": "Live status readouts showing graph mode, active curve counts, angular mode (RAD/DEG), and cursor coordinates.",
+      "placement": "top",
+      "icon": "info"
+    }
+  ]
+}

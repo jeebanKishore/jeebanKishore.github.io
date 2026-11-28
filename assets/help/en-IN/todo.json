@@ -1,0 +1,102 @@
+{
+  "projectId": "todo",
+  "title": "📅 Todo, Schedule & Time Tracking Studio",
+  "version": 1,
+  "steps": [
+    {
+      "title": "Interactive Multi-View Calendar 🗓️",
+      "description": "Visualize your schedule with dynamic Month, Week, and Agenda timeline views.",
+      "substeps": [
+        "Switch between full Month matrix, 7-day hourly Week breakdown, and chronological Agenda stream.",
+        "Click on any day cell to open the Day Inspection Drawer showing all scheduled tasks and regional holidays.",
+        "Hover over any calendar date and click '+' to quickly schedule a task on that exact date.",
+        "Overdue tasks are highlighted with prominent warning badges and sorted automatically to the top."
+      ]
+    },
+    {
+      "title": "Live Global Holiday Integration 🌍",
+      "description": "Seamlessly overlay official public holidays from over 100+ countries powered by Nager.Date API.",
+      "substeps": [
+        "Select your country from the Holiday Provider dropdown in the Calendar master pane.",
+        "Holidays are fetched live, cached client-side for 30 days, and fall back to local offline calendars if disconnected.",
+        "Festive pill badges indicate national and bank holidays directly on your calendar grid cells.",
+        "View both international names and native local language designations for all holidays."
+      ]
+    },
+    {
+      "title": "Real-Time Elapsed Focus Timer & Budgets ⏱️",
+      "description": "Track actual time spent against estimated budgets with integrated stopwatch and Pomodoro timers.",
+      "substeps": [
+        "Assign an estimated time budget (in minutes) to any task.",
+        "Click the play icon on any task card or calendar cell to start an active tracking stopwatch.",
+        "Watch the circular Focus Dial progress ring; when time spent exceeds your budget, the ring glows red for Overtime alert.",
+        "Run 25-minute Pomodoro focus sessions with configurable break intervals and synthesized Web Audio bell chimes."
+      ]
+    },
+    {
+      "title": "Task Management & Kanban Board 📋",
+      "description": "Organize tasks with priorities, custom tags, due times, and 3-column Kanban progression.",
+      "substeps": [
+        "Categorize tasks into Urgent, High, Medium, and Low priorities with theme-aware color coding.",
+        "Filter tasks instantly by status (All, Today, Overdue, Active, Done) or filter by custom hashtags (#Work, #Dev).",
+        "Use the Board view to track task velocity across To Do, In Progress, and Completed columns.",
+        "Export your complete database to JSON or restore configurations on any device with one click."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Zoneless Angular 22 Signal Architecture ⚡",
+      "description": "Built from the ground up with Angular 22 Signals, computed derivations, and OnPush change detection for zero lag and instant reactive updates."
+    },
+    {
+      "title": "Zero-Asset Synthesized Audio Chimes 🔔",
+      "description": "Leverages the browser's native Web Audio API to synthesize harmonious E-major chords and tick chimes on-the-fly without downloading external audio files."
+    },
+    {
+      "title": "Resilient 2-Tier Caching & Offline Fallback 🛡️",
+      "description": "Public holiday records are persisted in LocalStorage and supported by bundled emergency offline datasets so you never lose visibility into upcoming holidays."
+    },
+    {
+      "title": "Client-Side Data Privacy 🔒",
+      "description": "All tasks, time logs, and personal schedules are strictly stored locally in your browser with automated versioned serialization and zero cloud tracking."
+    }
+  ],
+  "tourSteps": [
+    {
+      "targetSelector": "[shell-rail]",
+      "title": "Studio Navigation Rail",
+      "content": "Switch between Tasks, Calendar, Focus Timer, Analytics, Settings, and Help Documentation.",
+      "placement": "right",
+      "icon": "tab"
+    },
+    {
+      "targetSelector": "[shell-master]",
+      "title": "Master Controls & Quick Form",
+      "content": "Filter tasks, add new action items with time budgets, select holiday countries, and inspect selected dates.",
+      "placement": "right",
+      "icon": "tune"
+    },
+    {
+      "targetSelector": "[shell-canvas-header]",
+      "title": "Calendar & View Switchers",
+      "content": "Toggle the canvas between Month Calendar, Week View, Chronological Agenda, Focus Dial, and Kanban Board.",
+      "placement": "bottom",
+      "icon": "view_week"
+    },
+    {
+      "targetSelector": "[shell-canvas-content]",
+      "title": "Interactive Productivity Stage",
+      "content": "Your main workspace: browse calendar dates, start inline task timers, and organize action items.",
+      "placement": "bottom",
+      "icon": "calendar_month"
+    },
+    {
+      "targetSelector": "[shell-canvas-footer]",
+      "title": "Live Status & Active Timer",
+      "content": "Live ticker showing the currently running task timer, overdue counters, and holiday sync status.",
+      "placement": "top",
+      "icon": "info"
+    }
+  ]
+}

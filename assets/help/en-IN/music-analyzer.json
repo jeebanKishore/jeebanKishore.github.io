@@ -1,0 +1,78 @@
+{
+  "projectId": "music-analyzer",
+  "title": "🎵 Music Analyzer Studio Guide",
+  "version": 1,
+  "steps": [
+    {
+      "title": "Dual Track Ingestion & Universal Decoding 🎛️",
+      "description": "Upload any two audio files (MP3, WAV, FLAC, AAC, OGG, WebM) via drag & drop into Slot A (Teal) and Slot B (Coral). If standard Web Audio decoding fails, the self-hosted WebAssembly FFmpeg fallback seamlessly transcode files in your browser with zero server roundtrips. Click 'Load Sample Tracks' to immediately test with harmonic synthesizer presets."
+    },
+    {
+      "title": "Real-Time 60+ FPS Spectrum Analysis ⚡",
+      "description": "High-resolution Fast Fourier Transform (FFT 1024 to 16384 bins) renders frequency responses from 20 Hz Sub-Bass to 20 kHz Brilliance. Choose between Logarithmic, Mel, or Linear frequency scales. Enable Peak Hold decay to track transient peaks, or switch to the 3D Waterfall Spectrogram to visualize harmonic evolution over time."
+    },
+    {
+      "title": "A/B Mastering Comparison & Delta Difference Curve 📊",
+      "description": "Crossfade seamlessly between Track A and Track B using the equal-power constant volume fader, or toggle Solo A / Solo B. The Delta view calculates dB_A - dB_B across all frequencies: teal areas indicate Track A dominance, while coral areas highlight Track B dominance. The studio calculates whole-song cosine spectral similarity and dynamic range metrics."
+    },
+    {
+      "title": "7-Band Musical Frequency Breakdown 🎹",
+      "description": "Inspect live acoustic energy distributed across 7 industry-standard musical frequency bands: Sub-Bass (20-60 Hz), Bass (60-250 Hz), Low Mid (250-500 Hz), Midrange (500-2000 Hz), High Mid (2-4 kHz), Presence (4-6 kHz), and Brilliance (6-20 kHz). Identify resonant peaks, masking frequencies, and mix imbalances instantly."
+    }
+  ],
+  "cards": [
+    {
+      "title": "Browser-Native DSP & Web Audio",
+      "description": "Utilizes dual AnalyserNodes with synchronized AudioBufferSourceNodes, Blackman-Harris windowing, and requestAnimationFrame canvas rendering without thread contention."
+    },
+    {
+      "title": "Zero-Upload Privacy",
+      "description": "All audio decoding, fast Fourier transforms, and spectral difference calculations execute entirely on your CPU inside your browser sandbox."
+    },
+    {
+      "title": "FFmpeg WASM Ingestion",
+      "description": "Self-hosted WebAssembly build of FFmpeg handles complex multimedia containers, multi-channel streams, and high-bitrate codecs client-side."
+    },
+    {
+      "title": "Equal-Power A/B Crossfader",
+      "description": "Trigonometric constant-power curve [cos(θ), sin(θ)] preserves perceived loudness when shifting between reference tracks and target masters."
+    }
+  ],
+  "tourSteps": [
+    {
+      "targetSelector": "[shell-rail]",
+      "title": "Navigation Rail",
+      "content": "Switch between Spectrum Analyzer, A/B Compare, 7-Band Breakdown, and FFT Resolution settings.",
+      "placement": "right",
+      "icon": "tab"
+    },
+    {
+      "targetSelector": "[shell-master]",
+      "title": "Audio Setup & Metrics",
+      "content": "Drop audio files, load presets, adjust crossfade, and review spectral similarity scores.",
+      "placement": "right",
+      "icon": "tune"
+    },
+    {
+      "targetSelector": "[shell-canvas-header]",
+      "title": "View Modes & Overlays",
+      "content": "Toggle Dual Overlay, Sharp Outlines, Octave Bars, Delta Difference, and Spectrogram waterfall.",
+      "placement": "bottom",
+      "icon": "visibility"
+    },
+    {
+      "targetSelector": "[shell-canvas-content]",
+      "title": "60 FPS Visualizer Stage",
+      "content": "Interactive high-precision canvas with frequency crosshair cursor and live musical note readout (A4=440Hz).",
+      "placement": "bottom",
+      "icon": "preview"
+    },
+    {
+      "targetSelector": "[shell-canvas-footer]",
+      "title": "Master Transport Bar",
+      "content": "Play, pause, scrub, loop, adjust master volume, or toggle A/B solo listening.",
+      "placement": "top",
+      "icon": "play_circle"
+    }
+  ]
+}
