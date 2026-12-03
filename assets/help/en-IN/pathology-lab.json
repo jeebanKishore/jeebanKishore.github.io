@@ -104,13 +104,13 @@
       ]
     },
     {
-      "title": "receipt_long 11. Invoice and payments",
-      "description": "Invoice & Billing is available after a valid patient and at least one selected panel exist. Review the calculated subtotal, choose a percentage discount, select Cash, UPI, or Card, enter the amount received and an optional payment/reference number, then record the payment. Partial and fully settled payments appear in payment history. Print Receipt produces a billing receipt; verify amounts and payment references before issuing it.",
+      "title": "receipt_long 11. Invoice, branding, and commission",
+      "description": "Configure default receipt branding, custom logos, and reusable co-branded partner presets (such as Thyrocare tie-ups) under Manage → Invoice & Receipt Branding. In Invoice & Billing, start from selected test panels or click Create Custom Invoice for standalone bills. Use the Receipt Branding / Template dropdown to select Own Lab, a saved preset, or Co-Branded / Partner Receipt (Custom Live Input) to enter partner fields and preview the live A5 receipt immediately. You can add custom line items, edit quantities and prices, and toggle Commission to track internal Partner/B2B costs and net lab margin (never printed on patient receipts). Record Cash, UPI, or Card payments and print the A5 receipt.",
       "substeps": [
-        "Open Invoice & Billing after patient and panel prerequisites are met.",
-        "Select a discount and payment method.",
-        "Enter the received amount and payment/reference number.",
-        "Record the payment and review history before printing the receipt."
+        "Set default receipt branding and partner tie-up presets in Manage → Invoice & Receipt Branding.",
+        "Open Invoice & Billing from selected tests or click Create Custom Invoice.",
+        "Pick Own Lab, a saved preset, or Co-Branded Receipt (Custom Live Input) from the dropdown to customize fields with live A5 preview.",
+        "Add custom items, track optional B2B commission, record payments, and print the A5 receipt."
       ]
     },
     {

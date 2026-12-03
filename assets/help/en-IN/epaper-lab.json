@@ -1,0 +1,35 @@
+{
+  "projectId": "epaper-lab",
+  "title": "🖥️ How to Use E-Paper Image Lab",
+  "version": 1,
+  "steps": [
+    {
+      "title": "1. Choose an Image & Panel Profile",
+      "description": "Upload any local image (up to 35 MB / 50 MP) or load the built-in test card. Select a Waveshare or Good Display panel profile, orientation, and fit mode, or enter custom dimensions up to 2048 × 2048."
+    },
+    {
+      "title": "2. Compare Dithering Methods",
+      "description": "Switch between None (nearest color), Ordered Bayer 4 × 4, and serpentine Floyd–Steinberg error diffusion, and tune the dither strength slider before clicking Convert."
+    },
+    {
+      "title": "3. Export PNG or V2 Firmware Framebuffer",
+      "description": "Download a palette-restricted PNG preview for any panel, or export a 4,736-byte .bin framebuffer and C header (.h) when targeting the Waveshare 2.9″ V2 black-and-white mode."
+    }
+  ],
+  "tourSteps": [
+    {
+      "targetSelector": "[shell-rail]",
+      "title": "E-Paper Workflow Tabs",
+      "content": "Switch between Panel & Source, Dithering, and Export.",
+      "placement": "right",
+      "icon": "tab"
+    },
+    {
+      "targetSelector": "[shell-master]",
+      "title": "Panel & Dithering Controls",
+      "content": "Configure hardware dimensions, palette, fit mode, and dithering strength.",
+      "placement": "right",
+      "icon": "tune"
+    }
+  ]
+}

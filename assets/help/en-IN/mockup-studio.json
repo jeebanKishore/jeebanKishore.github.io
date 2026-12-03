@@ -1,0 +1,151 @@
+{
+  "projectId": "mockup-studio",
+  "title": "Mockup Studio: 3D product mockup & UV config guide",
+  "version": 2,
+  "steps": [
+    {
+      "title": "view_in_ar 1. Load a 3D model",
+      "description": "Start in the Model tab. Upload your own 3D product (.glb, .gltf, .obj, .fbx, .stl, or .ply) or click Try a sample to load a ready-made T-shirt, mug, or cap. Mockup Studio centres the model, fits the camera, lists its meshes, and extracts the UV layout when the model has UV coordinates.",
+      "substeps": [
+        "Click Upload Model and pick a file, or click Try a sample to explore without your own files.",
+        "Compressed glTF/GLB files (Draco or Meshopt) are supported.",
+        "STL and PLY files have no UV map, so you can preview them but can't apply artwork to them.",
+        "In Scene Objects, show or hide individual meshes. Floors and ground planes are hidden automatically and marked Auto.",
+        "Clear the model upload to remove the model from the scene."
+      ]
+    },
+    {
+      "title": "tune 2. Set up the scene",
+      "description": "Use the Model tab to control how the product looks: camera, lighting, material, and background. Changes appear live in the 3D Preview.",
+      "substeps": [
+        "Camera: turn Auto-rotate on or off and set the rotation speed. When Auto-rotate is off, use Tilt and Spin to pose the model.",
+        "Lighting: Ambient sets the overall brightness; Key Light sets the main directional light.",
+        "Material: set Roughness (matte or glossy) and Metalness. Base Colour sets the product colour behind your artwork; the artwork itself is not tinted.",
+        "Background: pick a solid colour, reset to the transparent glass grid, or upload a background image with Fit and Opacity options. The background image is included in screenshots and videos.",
+        "Reset (top bar) clears everything and restores all defaults."
+      ]
+    },
+    {
+      "title": "brush 3. Compose the Texture Plan",
+      "description": "Open the Texture Plan (or Split View to see 2D and 3D side by side). The square 1000 × 1000 artboard is the model's UV space; anything you place here wraps onto the 3D product.",
+      "substeps": [
+        "Add image layers (PNG, JPG, WebP, GIF, or SVG) from the Texture tab. Large images are downscaled automatically to keep editing smooth.",
+        "Drag a layer to move it. Drag a corner handle to resize; image layers keep their aspect ratio by default, and holding Shift unlocks it. Edge handles stretch one side.",
+        "Drag the round handle above a layer to rotate it; hold Shift to snap to 15° steps.",
+        "Turn on Grid and Show UV Layout to line artwork up with the model's UV islands.",
+        "Use Fit 1:1 to fill the whole UV square, Center to centre the layer, or Fit Layer to scale it to 80% of the artboard.",
+        "Zoom with the toolbar or Ctrl + mouse wheel (towards the cursor). Hold Space and drag to pan; pinch to zoom on touch devices."
+      ]
+    },
+    {
+      "title": "layers 4. Manage layers & text",
+      "description": "The layer list shows the front-most layer at the top, just like Figma or Photoshop. Each layer card has its own visibility, opacity, and blend mode.",
+      "substeps": [
+        "Click a layer card (or Tab to it and press Enter) to select it.",
+        "Use the ⋮ menu to Move Up (bring forward), Move Down (send back), Promote to Print Zone, or Delete.",
+        "Set opacity on the card. Blend Mode offers Normal, Multiply, Screen, and Overlay; the 2D stage shows the same blend as the 3D model.",
+        "Screen and Overlay have no visible effect over a pure white background; a tip appears when that happens.",
+        "Add text from Add Text: choose a font, size, colour, and bold, then click Add Layer.",
+        "Double-click a text layer to edit its text, font, or colour later."
+      ]
+    },
+    {
+      "title": "grid_on 5. Build the 3D UV Config JSON",
+      "description": "Use the UV Map tab to define reusable print areas and colour regions for downstream print-designer tools, without guessing UV coordinates by hand.",
+      "substeps": [
+        "Click Add Side to create a Print Side, or From Layers to create one per visible layer (you'll be asked before existing sides are replaced).",
+        "Turn on 3D Calibration Cards (▲ TOP) and rotate or flip each side until its card reads upright on the 3D model. The cards are for alignment only and never appear in exports.",
+        "Click Add Region to define base or accent Colour Regions (for example, body or collar) that sit underneath artwork.",
+        "Fine-tune X, Y, W, H, and rotation with the number fields on each card; drag zones on the stage to adjust them visually.",
+        "Unselected zones show only their outline and label, so artwork underneath stays clickable."
+      ]
+    },
+    {
+      "title": "data_object 6. Export & import the config",
+      "description": "The Export tab shows the live config in two formats. Compact uses imageRectangle, imageRotation, colorRectangle, and colorRectangleValue; Modern is a versioned schema with named print and colour zones.",
+      "substeps": [
+        "Choose Compact or Modern, then click Copy or Export JSON.",
+        "If you haven't defined any Print Sides, the JSON is derived from your visible layers and a banner tells you so.",
+        "Use Import JSON to load a saved config. Zones, material, visible meshes, and auto-rotate settings are restored."
+      ]
+    },
+    {
+      "title": "photo_camera 7. Capture screenshots & video",
+      "description": "Capture the 3D mockup as a PNG or as a seamless 360° turntable video. Exports match what you see, including the background image, and leave out calibration cards.",
+      "substeps": [
+        "Drag on the 3D canvas to orbit and scroll to zoom.",
+        "Click Screenshot to save a PNG; a confirmation appears when it's saved.",
+        "Click Export Video to record one full 360° rotation as a square MP4. Progress shows two stages: Capturing, then Encoding.",
+        "Video encoding uses the browser's built-in encoder when available; older browsers download a fallback encoder the first time you export, which can take a moment.",
+        "MP4 has no transparency, so a transparent background is exported as a solid fill."
+      ]
+    },
+    {
+      "title": "keyboard 8. Keyboard shortcuts",
+      "description": "Shortcuts work on the Texture Plan when a layer is selected (Cmd replaces Ctrl on macOS).",
+      "substeps": [
+        "Ctrl + Z: Undo. Ctrl + Shift + Z: Redo.",
+        "Delete: remove the selected layer.",
+        "Arrow keys: nudge 1 unit. Shift + Arrow keys: nudge 10 units.",
+        "Ctrl + D: duplicate the selected layer.",
+        "Shift while resizing: toggle aspect-ratio lock. Shift while rotating: snap to 15°.",
+        "Ctrl + mouse wheel: zoom the stage. Space + drag: pan."
+      ]
+    },
+    {
+      "title": "help_outline 9. Troubleshooting",
+      "description": "Quick fixes for the most common issues. Errors are also shown as notifications at the bottom of the screen.",
+      "substeps": [
+        "Texture and UV Map tabs are disabled: load a model first. UV Map also needs a model with UV coordinates.",
+        "Artwork doesn't appear on the model: the format may have no UV map (STL/PLY), or the artwork sits outside the model's UV islands. Turn on Show UV Layout to check.",
+        "Artwork appears mirrored or upside down on the model: rotate or flip the layer, or use Calibration Cards to confirm the orientation of each side.",
+        "A custom font looks wrong: only the bundled fonts in the font picker are available for text layers.",
+        "3D Preview doesn't load: Mockup Studio needs a browser with OffscreenCanvas and WebGL support, such as a current version of Chrome, Edge, Firefox, or Safari."
+      ]
+    }
+  ],
+  "tourSteps": [
+    {
+      "targetSelector": "[shell-rail]",
+      "title": "Studio Navigation Rail",
+      "content": "Switch between Model & Scene, Texture & Layers, UV Map Inspector, Export & Config JSON, and Help.",
+      "placement": "left",
+      "icon": "tab"
+    },
+    {
+      "targetSelector": "[shell-master]",
+      "title": "Model, Texture & UV Controls",
+      "content": "Upload a 3D mesh or pick a sample, adjust camera, lighting, and materials, add text/image layers, or define Print Sides and Color Regions.",
+      "placement": "left",
+      "icon": "tune"
+    },
+    {
+      "targetSelector": ".sample-pills",
+      "title": "Instant Offline Samples",
+      "content": "Click T-Shirt, Ceramic Mug, or Cap to load a ready-to-edit 3D blank and sample artwork immediately.",
+      "placement": "left",
+      "icon": "view_in_ar"
+    },
+    {
+      "targetSelector": "[shell-canvas-header]",
+      "title": "3D, Texture Plan & Split View",
+      "content": "Switch between 3D Preview, the 2D Texture Plan UV editor, or side-by-side Split View for live editing. Use Reset anytime to clear the workspace.",
+      "placement": "bottom",
+      "icon": "vertical_split"
+    },
+    {
+      "targetSelector": "[shell-canvas-content]",
+      "title": "Interactive 3D & UV Stage",
+      "content": "Drag on the 3D canvas to orbit and scroll to zoom, or align layers and Print Sides over the UV wireframe in Texture Plan / Split View.",
+      "placement": "right",
+      "icon": "3d_rotation"
+    },
+    {
+      "targetSelector": "[shell-canvas-footer]",
+      "title": "Quick Screenshot & Video Export",
+      "content": "Capture a high-resolution PNG screenshot or render a seamless 360° turntable MP4 video anytime.",
+      "placement": "top",
+      "icon": "photo_camera"
+    }
+  ]
+}

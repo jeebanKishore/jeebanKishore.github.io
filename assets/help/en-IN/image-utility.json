@@ -22,6 +22,10 @@
     {
       "title": "EXIF Privacy Sanitizer & DPI Embedding 🛡️",
       "description": "Inspect camera and GPS metadata, strip sensitive geolocation tags with 1 click before sharing, and inject authentic JFIF 200/300 DPI tags directly into the exported JPEG."
+    },
+    {
+      "title": "Multi-Image Lab (Merge, Split, Collage & Print Sheets) 🧩",
+      "description": "Switch to the Merge, Split & Collage rail icon to stitch photos horizontally/vertically (including Govt Photo + Signature composites), slice images into grids with 1-click ZIP export, build interactive collages, tile passport photos onto 4x6/A4 print PDFs, mask sensitive regions with blur/pixelate redaction & KYC watermarks, or create before/after comparisons and color palette cards."
     }
   ],
   "tourSteps": [
