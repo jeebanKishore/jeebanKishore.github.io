@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="p-dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#5eead4" opacity="0.26"/>
+    </pattern>
+    <radialGradient id="p-glow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#5eead4" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#f1f5f9"/>
+  <rect width="800" height="400" fill="url(#p-dots)"/>
+  <rect width="800" height="400" fill="url(#p-glow)"/>
+  <circle cx="400" cy="200" r="240" fill="none" stroke="#5eead4" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.22"/>
+  <g transform="translate(160, 20)">
+    
+        
+    <defs>
+      <linearGradient id="c-acc" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#8dd9cf"/>
+        <stop offset="48%" stop-color="#50c4b5"/>
+        <stop offset="100%" stop-color="#3b8d87"/>
+      </linearGradient>
+      <radialGradient id="c-acc-sph" cx="30%" cy="26%" r="72%">
+        <stop offset="0%" stop-color="#8dd9cf"/>
+        <stop offset="52%" stop-color="#50c4b5"/>
+        <stop offset="100%" stop-color="#2e6d6b"/>
+      </radialGradient>
+      <linearGradient id="c-navy" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+             <stop offset="55%" stop-color="#f1f5f9"/>
+             <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+      <linearGradient id="c-white" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="55%" stop-color="#e2e8f0"/>
+        <stop offset="100%" stop-color="#94a3b8"/>
+      </linearGradient>
+      <linearGradient id="c-ink" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#334155"/>
+             <stop offset="100%" stop-color="#0f172a"/>
+      </linearGradient>
+      <linearGradient id="c-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="55%" stop-color="#facc15"/>
+        <stop offset="100%" stop-color="#ca8a04"/>
+      </linearGradient>
+      <linearGradient id="c-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.82)"/>
+             <stop offset="45%" stop-color="rgba(241,245,249,0.55)"/>
+             <stop offset="100%" stop-color="rgba(203,213,225,0.65)"/>
+      </linearGradient>
+      <linearGradient id="c-sheen" x1="0%" y1="0%" x2="75%" y2="85%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+        <stop offset="38%" stop-color="#ffffff" stop-opacity="0.18"/>
+        <stop offset="62%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  
+        <defs>
+          <linearGradient id="mug-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#cbd5e1"/>
+            <stop offset="28%" stop-color="#ffffff"/>
+            <stop offset="68%" stop-color="#e2e8f0"/>
+            <stop offset="100%" stop-color="#94a3b8"/>
+          </linearGradient>
+          <clipPath id="mug-print-clip">
+            <path d="M156 146 A66 18 0 0 0 288 146 L288 248 A66 18 0 0 1 156 248 Z"/>
+          </clipPath>
+        </defs>
+        <ellipse cx="226" cy="314" rx="112" ry="18" fill="#64748b" opacity="0.24"/>
+        <path d="M296 140 C354 140, 354 244, 296 244" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linecap="round"/>
+        <path d="M296 138 C350 138, 350 242, 296 242" fill="none" stroke="url(#c-white)" stroke-width="20" stroke-linecap="round"/>
+        <path d="M296 140 C342 140, 342 240, 296 240" fill="none" stroke="#090e1a" stroke-width="8" stroke-linecap="round" opacity="0.25"/>
+        <path d="M142 104 L142 282 A80 22 0 0 0 302 282 L302 104 Z" fill="url(#mug-cyl)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.75"/>
+        <ellipse cx="222" cy="104" rx="80" ry="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <ellipse cx="222" cy="105" rx="68" ry="16" fill="#0f172a"/>
+        <ellipse cx="222" cy="109" rx="60" ry="12" fill="#1e1b4b" opacity="0.85"/>
+        <path d="M156 146 A66 18 0 0 0 288 146 L288 248 A66 18 0 0 1 156 248 Z" fill="#0f172a"/>
+        <g clip-path="url(#mug-print-clip)">
+          
+    <circle cx="192" cy="183" r="16" fill="#64748b" opacity="0.22"/>
+    <circle cx="192" cy="180" r="16" fill="url(#c-gold)"/>
+    <ellipse cx="187.52" cy="175.2" rx="5.44" ry="3.04" fill="#ffffff" opacity="0.52" transform="rotate(-25 187.52 175.2)"/>
+    <path d="M184.8 190.4 A12.48 12.48 0 0 0 202.4 185.6" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.22"/>
+  
+          <path d="M150 258 L194 202 L226 232 L254 196 L294 258 Z" fill="url(#c-acc)"/>
+          <path d="M150 264 Q222 280 294 264" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.35"/>
+        </g>
+        <path d="M156 146 A66 18 0 0 0 288 146 L288 248 A66 18 0 0 1 156 248 Z" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.85"/>
+        
+    <circle cx="156" cy="149" r="5" fill="#64748b" opacity="0.22"/>
+    <circle cx="156" cy="146" r="5" fill="url(#c-gold)"/>
+    <ellipse cx="154.6" cy="144.5" rx="1.7000000000000002" ry="0.95" fill="#ffffff" opacity="0.52" transform="rotate(-25 154.6 144.5)"/>
+    <path d="M153.75 149.25 A3.9000000000000004 3.9000000000000004 0 0 0 159.25 147.75" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+        
+    <circle cx="288" cy="149" r="5" fill="#64748b" opacity="0.22"/>
+    <circle cx="288" cy="146" r="5" fill="url(#c-gold)"/>
+    <ellipse cx="286.6" cy="144.5" rx="1.7000000000000002" ry="0.95" fill="#ffffff" opacity="0.52" transform="rotate(-25 286.6 144.5)"/>
+    <path d="M285.75 149.25 A3.9000000000000004 3.9000000000000004 0 0 0 291.25 147.75" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+        
+    <circle cx="156" cy="251" r="5" fill="#64748b" opacity="0.22"/>
+    <circle cx="156" cy="248" r="5" fill="url(#c-gold)"/>
+    <ellipse cx="154.6" cy="246.5" rx="1.7000000000000002" ry="0.95" fill="#ffffff" opacity="0.52" transform="rotate(-25 154.6 246.5)"/>
+    <path d="M153.75 251.25 A3.9000000000000004 3.9000000000000004 0 0 0 159.25 249.75" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+        
+    <circle cx="288" cy="251" r="5" fill="#64748b" opacity="0.22"/>
+    <circle cx="288" cy="248" r="5" fill="url(#c-gold)"/>
+    <ellipse cx="286.6" cy="246.5" rx="1.7000000000000002" ry="0.95" fill="#ffffff" opacity="0.52" transform="rotate(-25 286.6 246.5)"/>
+    <path d="M285.75 251.25 A3.9000000000000004 3.9000000000000004 0 0 0 291.25 249.75" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+        <path d="M198 72 C190 56, 208 46, 200 32" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+        <path d="M236 68 C228 52, 246 42, 238 28" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+        
+    <polygon points="356,82 365.84,94 356,106 346.16,94" fill="url(#c-gold)"/>
+    <polygon points="356,82 365.84,94 356,95.8" fill="#fef9c3" opacity="0.6"/>
+  
+      
+  </g>
+</svg>

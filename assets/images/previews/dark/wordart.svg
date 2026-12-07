@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="p-dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#f472b6" opacity="0.18"/>
+    </pattern>
+    <radialGradient id="p-glow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#f472b6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#090e1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#090e1a"/>
+  <rect width="800" height="400" fill="url(#p-dots)"/>
+  <rect width="800" height="400" fill="url(#p-glow)"/>
+  <circle cx="400" cy="200" r="240" fill="none" stroke="#f472b6" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.16"/>
+  <g transform="translate(160, 20)">
+    
+        
+    <defs>
+      <linearGradient id="c-acc" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#f9b1d7"/>
+        <stop offset="48%" stop-color="#f472b6"/>
+        <stop offset="100%" stop-color="#88446e"/>
+      </linearGradient>
+      <radialGradient id="c-acc-sph" cx="30%" cy="26%" r="72%">
+        <stop offset="0%" stop-color="#f9b1d7"/>
+        <stop offset="52%" stop-color="#f472b6"/>
+        <stop offset="100%" stop-color="#542e4c"/>
+      </radialGradient>
+      <linearGradient id="c-navy" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#3b4963"/>
+             <stop offset="50%" stop-color="#1e293b"/>
+             <stop offset="100%" stop-color="#0b1120"/>
+      </linearGradient>
+      <linearGradient id="c-white" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="55%" stop-color="#e2e8f0"/>
+        <stop offset="100%" stop-color="#94a3b8"/>
+      </linearGradient>
+      <linearGradient id="c-ink" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+             <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+      <linearGradient id="c-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="55%" stop-color="#facc15"/>
+        <stop offset="100%" stop-color="#ca8a04"/>
+      </linearGradient>
+      <linearGradient id="c-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.18)"/>
+             <stop offset="45%" stop-color="rgba(148,163,184,0.08)"/>
+             <stop offset="100%" stop-color="rgba(15,23,42,0.52)"/>
+      </linearGradient>
+      <linearGradient id="c-sheen" x1="0%" y1="0%" x2="75%" y2="85%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+        <stop offset="38%" stop-color="#ffffff" stop-opacity="0.05"/>
+        <stop offset="62%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  
+        <defs>
+          <clipPath id="wa-cloud-clip">
+            <path d="M124 274 C84 274, 62 246, 68 212 C72 184, 96 168, 120 170 C116 132, 146 98, 188 102 C204 72, 246 62, 282 82 C318 76, 354 102, 356 140 C390 144, 414 174, 410 212 C406 248, 380 274, 344 274 Z"/>
+          </clipPath>
+        </defs>
+        <ellipse cx="242" cy="306" rx="152" ry="16" fill="#020617" opacity="0.55"/>
+        <path d="M124 274 C84 274, 62 246, 68 212 C72 184, 96 168, 120 170 C116 132, 146 98, 188 102 C204 72, 246 62, 282 82 C318 76, 354 102, 356 140 C390 144, 414 174, 410 212 C406 248, 380 274, 344 274 Z" transform="translate(8, 10)" fill="#88446e" opacity="1" stroke="#f472b6" stroke-width="1.5" stroke-opacity="0.35"/>
+        <path d="M124 274 C84 274, 62 246, 68 212 C72 184, 96 168, 120 170 C116 132, 146 98, 188 102 C204 72, 246 62, 282 82 C318 76, 354 102, 356 140 C390 144, 414 174, 410 212 C406 248, 380 274, 344 274 Z" fill="url(#c-navy)" stroke="url(#c-acc)" stroke-width="3"/>
+        <g clip-path="url(#wa-cloud-clip)">
+          <rect x="60" y="60" width="360" height="220" fill="url(#c-sheen)" opacity="0.65"/>
+          
+        <text x="232" y="204" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="42" font-weight="900" letter-spacing="0.8"
+              transform="rotate(0 232 204)"
+              fill="url(#c-ink)" opacity="1">WORD</text>
+      
+        <text x="246" y="158" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="28" font-weight="900" letter-spacing="0.8"
+              transform="rotate(0 246 158)"
+              fill="url(#c-acc)" opacity="0.98">CLOUD</text>
+      
+        <text x="328" y="214" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="30" font-weight="900" letter-spacing="0.8"
+              transform="rotate(0 328 214)"
+              fill="url(#c-gold)" opacity="0.98">ART</text>
+      
+        <text x="144" y="210" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="28" font-weight="900" letter-spacing="0.8"
+              transform="rotate(0 144 210)"
+              fill="url(#c-acc)" opacity="0.96">3D</text>
+      
+        <text x="246" y="122" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="19" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 246 122)"
+              fill="#e2e8f0" opacity="0.88">DESIGN</text>
+      
+        <text x="224" y="244" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="20" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 224 244)"
+              fill="url(#c-acc)" opacity="0.9">VECTOR</text>
+      
+        <text x="170" y="154" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="18" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 170 154)"
+              fill="#e2e8f0" opacity="0.85">TYPE</text>
+      
+        <text x="326" y="172" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="17" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 326 172)"
+              fill="url(#c-ink)" opacity="0.85">WARP</text>
+      
+        <text x="132" y="248" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="16" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 132 248)"
+              fill="url(#c-gold)" opacity="0.9">GLOW</text>
+      
+        <text x="324" y="248" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="17" font-weight="800" letter-spacing="0.8"
+              transform="rotate(0 324 248)"
+              fill="#94a3b8" opacity="0.85">STYLE</text>
+      
+        <text x="96" y="222" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="13" font-weight="700" letter-spacing="0.8"
+              transform="rotate(-90 96 222)"
+              fill="#94a3b8" opacity="0.72">FONT</text>
+      
+        <text x="382" y="212" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="13" font-weight="700" letter-spacing="0.8"
+              transform="rotate(90 382 212)"
+              fill="#f472b6" opacity="0.78">MESH</text>
+      
+        <text x="180" y="126" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="11" font-weight="700" letter-spacing="0.8"
+              transform="rotate(0 180 126)"
+              fill="#f472b6" opacity="0.7">CURVE</text>
+      
+        <text x="306" y="130" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="11" font-weight="700" letter-spacing="0.8"
+              transform="rotate(0 306 130)"
+              fill="#94a3b8" opacity="0.72">MASK</text>
+      
+        <text x="246" y="96" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="11" font-weight="700" letter-spacing="0.8"
+              transform="rotate(0 246 96)"
+              fill="url(#c-gold)" opacity="0.85">PACK</text>
+      
+        <text x="226" y="263" text-anchor="middle"
+              font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,sans-serif"
+              font-size="11" font-weight="700" letter-spacing="0.8"
+              transform="rotate(0 226 263)"
+              fill="#94a3b8" opacity="0.7">SHAPE</text>
+      
+        </g>
+        
+    <polygon points="92,106 101.84,118 92,130 82.16,118" fill="url(#c-gold)"/>
+    <polygon points="92,106 101.84,118 92,119.8" fill="#fef9c3" opacity="0.6"/>
+  
+        
+    <circle cx="390" cy="121" r="9" fill="#020617" opacity="0.35"/>
+    <circle cx="390" cy="118" r="9" fill="url(#c-acc-sph)"/>
+    <ellipse cx="387.48" cy="115.3" rx="3.06" ry="1.71" fill="#ffffff" opacity="0.52" transform="rotate(-25 387.48 115.3)"/>
+    <path d="M385.95 123.85 A7.0200000000000005 7.0200000000000005 0 0 0 395.85 121.15" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+      
+  </g>
+</svg>

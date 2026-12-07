@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="p-dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#fda4af" opacity="0.26"/>
+    </pattern>
+    <radialGradient id="p-glow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#fda4af" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#fda4af" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#f1f5f9"/>
+  <rect width="800" height="400" fill="url(#p-dots)"/>
+  <rect width="800" height="400" fill="url(#p-glow)"/>
+  <circle cx="400" cy="200" r="240" fill="none" stroke="#fda4af" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.22"/>
+  <g transform="translate(160, 20)">
+    
+        
+    <defs>
+      <linearGradient id="c-acc" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#e2b4bb"/>
+        <stop offset="48%" stop-color="#d28b97"/>
+        <stop offset="100%" stop-color="#966672"/>
+      </linearGradient>
+      <radialGradient id="c-acc-sph" cx="30%" cy="26%" r="72%">
+        <stop offset="0%" stop-color="#e2b4bb"/>
+        <stop offset="52%" stop-color="#d28b97"/>
+        <stop offset="100%" stop-color="#724f5b"/>
+      </radialGradient>
+      <linearGradient id="c-navy" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+             <stop offset="55%" stop-color="#f1f5f9"/>
+             <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+      <linearGradient id="c-white" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="55%" stop-color="#e2e8f0"/>
+        <stop offset="100%" stop-color="#94a3b8"/>
+      </linearGradient>
+      <linearGradient id="c-ink" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#334155"/>
+             <stop offset="100%" stop-color="#0f172a"/>
+      </linearGradient>
+      <linearGradient id="c-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="55%" stop-color="#facc15"/>
+        <stop offset="100%" stop-color="#ca8a04"/>
+      </linearGradient>
+      <linearGradient id="c-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.82)"/>
+             <stop offset="45%" stop-color="rgba(241,245,249,0.55)"/>
+             <stop offset="100%" stop-color="rgba(203,213,225,0.65)"/>
+      </linearGradient>
+      <linearGradient id="c-sheen" x1="0%" y1="0%" x2="75%" y2="85%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+        <stop offset="38%" stop-color="#ffffff" stop-opacity="0.18"/>
+        <stop offset="62%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  
+        <defs>
+          <linearGradient id="cp-hue-h" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ef4444"/>
+            <stop offset="17%" stop-color="#facc15"/>
+            <stop offset="33%" stop-color="#22c55e"/>
+            <stop offset="50%" stop-color="#06b6d4"/>
+            <stop offset="67%" stop-color="#3b82f6"/>
+            <stop offset="83%" stop-color="#a855f7"/>
+            <stop offset="100%" stop-color="#ef4444"/>
+          </linearGradient>
+          <linearGradient id="cp-hue-v" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ef4444"/>
+            <stop offset="17%" stop-color="#facc15"/>
+            <stop offset="33%" stop-color="#22c55e"/>
+            <stop offset="50%" stop-color="#06b6d4"/>
+            <stop offset="67%" stop-color="#3b82f6"/>
+            <stop offset="83%" stop-color="#a855f7"/>
+            <stop offset="100%" stop-color="#ef4444"/>
+          </linearGradient>
+          <linearGradient id="cp-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+            <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#020617" stop-opacity="0.92"/>
+          </linearGradient>
+          <linearGradient id="cp-alpha-v" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#d28b97" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#d28b97" stop-opacity="0"/>
+          </linearGradient>
+          <pattern id="cp-chk" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+            <rect width="6" height="6" fill="#94a3b8"/>
+            <rect x="6" y="0" width="6" height="6" fill="#475569"/>
+            <rect x="0" y="6" width="6" height="6" fill="#475569"/>
+            <rect x="6" y="6" width="6" height="6" fill="#94a3b8"/>
+          </pattern>
+        </defs>
+        <ellipse cx="240" cy="326" rx="178" ry="18" fill="#64748b" opacity="0.24"/>
+        <rect x="56" y="42" width="368" height="276" rx="24" fill="#966672" transform="translate(0, 6)" opacity="0.3"/>
+        <rect x="56" y="42" width="368" height="276" rx="24" fill="url(#c-navy)" stroke="#cbd5e1" stroke-width="1.5" stroke-opacity="0.6"/>
+        
+    <rect x="56" y="42" width="368" height="276" rx="24" fill="url(#c-sheen)" pointer-events="none"/>
+    <path d="M80 43.5 L400 43.5" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.9" stroke-linecap="round"/>
+  
+
+        <rect x="76" y="64" width="234" height="230" rx="16" fill="url(#cp-hue-h)"/>
+        <rect x="76" y="64" width="234" height="230" rx="16" fill="url(#cp-dark)" stroke="#475569" stroke-width="1.2"/>
+
+        <line x1="214" y1="68" x2="214" y2="132" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+        <line x1="214" y1="160" x2="214" y2="290" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+        <line x1="80" y1="146" x2="200" y2="146" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+        <line x1="228" y1="146" x2="306" y2="146" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+        <circle cx="214" cy="146" r="14" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+        <circle cx="214" cy="146" r="17.5" fill="none" stroke="#020617" stroke-width="1.5" opacity="0.5"/>
+
+        <rect x="330" y="64" width="18" height="166" rx="9" fill="url(#cp-hue-v)" stroke="#334155" stroke-width="1"/>
+        
+    <circle cx="339" cy="159" r="11" fill="#64748b" opacity="0.22"/>
+    <circle cx="339" cy="156" r="11" fill="url(#c-white)"/>
+    <ellipse cx="335.92" cy="152.7" rx="3.74" ry="2.09" fill="#ffffff" opacity="0.52" transform="rotate(-25 335.92 152.7)"/>
+    <path d="M334.05 163.15 A8.58 8.58 0 0 0 346.15 159.85" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+
+        <rect x="372" y="64" width="18" height="166" rx="9" fill="url(#cp-chk)" stroke="#334155" stroke-width="1"/>
+        <rect x="372" y="64" width="18" height="166" rx="9" fill="url(#cp-alpha-v)"/>
+        
+    <circle cx="381" cy="115" r="11" fill="#64748b" opacity="0.22"/>
+    <circle cx="381" cy="112" r="11" fill="url(#c-white)"/>
+    <ellipse cx="377.92" cy="108.7" rx="3.74" ry="2.09" fill="#ffffff" opacity="0.52" transform="rotate(-25 377.92 108.7)"/>
+    <path d="M376.05 119.15 A8.58 8.58 0 0 0 388.15 115.85" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-linecap="round" opacity="0.22"/>
+  
+
+        
+    <circle cx="360" cy="271" r="25" fill="#64748b" opacity="0.22"/>
+    <circle cx="360" cy="268" r="25" fill="url(#c-acc-sph)"/>
+    <ellipse cx="353" cy="260.5" rx="8.5" ry="4.75" fill="#ffffff" opacity="0.52" transform="rotate(-25 353 260.5)"/>
+    <path d="M348.75 284.25 A19.5 19.5 0 0 0 376.25 276.75" fill="none" stroke="#ffffff" stroke-width="2.0" stroke-linecap="round" opacity="0.22"/>
+  
+      
+  </g>
+</svg>

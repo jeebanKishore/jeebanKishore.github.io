@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="p-dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#fb923c" opacity="0.26"/>
+    </pattern>
+    <radialGradient id="p-glow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#fb923c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#f1f5f9"/>
+  <rect width="800" height="400" fill="url(#p-dots)"/>
+  <rect width="800" height="400" fill="url(#p-glow)"/>
+  <circle cx="400" cy="200" r="240" fill="none" stroke="#fb923c" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.22"/>
+  <g transform="translate(160, 20)">
+    
+        
+    <defs>
+      <linearGradient id="c-acc" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#e1aa7e"/>
+        <stop offset="48%" stop-color="#d17c39"/>
+        <stop offset="100%" stop-color="#955b30"/>
+      </linearGradient>
+      <radialGradient id="c-acc-sph" cx="30%" cy="26%" r="72%">
+        <stop offset="0%" stop-color="#e1aa7e"/>
+        <stop offset="52%" stop-color="#d17c39"/>
+        <stop offset="100%" stop-color="#71472a"/>
+      </radialGradient>
+      <linearGradient id="c-navy" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+             <stop offset="55%" stop-color="#f1f5f9"/>
+             <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+      <linearGradient id="c-white" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="55%" stop-color="#e2e8f0"/>
+        <stop offset="100%" stop-color="#94a3b8"/>
+      </linearGradient>
+      <linearGradient id="c-ink" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#334155"/>
+             <stop offset="100%" stop-color="#0f172a"/>
+      </linearGradient>
+      <linearGradient id="c-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="55%" stop-color="#facc15"/>
+        <stop offset="100%" stop-color="#ca8a04"/>
+      </linearGradient>
+      <linearGradient id="c-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.82)"/>
+             <stop offset="45%" stop-color="rgba(241,245,249,0.55)"/>
+             <stop offset="100%" stop-color="rgba(203,213,225,0.65)"/>
+      </linearGradient>
+      <linearGradient id="c-sheen" x1="0%" y1="0%" x2="75%" y2="85%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+        <stop offset="38%" stop-color="#ffffff" stop-opacity="0.18"/>
+        <stop offset="62%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+  
+        <ellipse cx="214" cy="326" rx="152" ry="16" fill="#64748b" opacity="0.24"/>
+        <rect x="60" y="42" width="308" height="276" rx="24" fill="url(#c-navy)" stroke="#cbd5e1" stroke-width="1.5" stroke-opacity="0.6"/>
+        
+    <rect x="60" y="42" width="308" height="276" rx="24" fill="url(#c-sheen)" pointer-events="none"/>
+    <path d="M84 43.5 L344 43.5" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.9" stroke-linecap="round"/>
+  
+        <rect x="74" y="118" width="260" height="128" rx="14" fill="url(#c-glass)" stroke="#d17c39" stroke-width="1.8" stroke-opacity="0.75"/>
+        
+        <rect x="84" y="66" width="164" height="20" rx="7"
+              fill="#cbd5e1"
+              stroke="#cbd5e1" stroke-width="0.8"
+              opacity="0.4"/>
+        <rect x="96" y="73" width="90" height="6" rx="3"
+              fill="#64748b" opacity="0.4"/>
+      
+        <rect x="102" y="94" width="192" height="20" rx="7"
+              fill="#cbd5e1"
+              stroke="#cbd5e1" stroke-width="0.8"
+              opacity="0.4"/>
+        <rect x="114" y="101" width="106" height="6" rx="3"
+              fill="#64748b" opacity="0.4"/>
+      
+        <rect x="102" y="128" width="210" height="20" rx="7"
+              fill="url(#c-navy)"
+              stroke="#d17c39" stroke-width="1.3"
+              opacity="1"/>
+        <rect x="114" y="135" width="116" height="6" rx="3"
+              fill="url(#c-ink)" opacity="0.85"/>
+      
+        <rect x="120" y="158" width="176" height="20" rx="7"
+              fill="url(#c-acc)"
+              stroke="#d17c39" stroke-width="1.3"
+              opacity="1"/>
+        <rect x="132" y="165" width="97" height="6" rx="3"
+              fill="#ffffff" opacity="0.85"/>
+      
+        <rect x="120" y="188" width="204" height="20" rx="7"
+              fill="url(#c-navy)"
+              stroke="#d17c39" stroke-width="1.3"
+              opacity="1"/>
+        <rect x="132" y="195" width="112" height="6" rx="3"
+              fill="url(#c-ink)" opacity="0.85"/>
+      
+        <rect x="102" y="218" width="154" height="20" rx="7"
+              fill="url(#c-navy)"
+              stroke="#d17c39" stroke-width="1.3"
+              opacity="1"/>
+        <rect x="114" y="225" width="85" height="6" rx="3"
+              fill="url(#c-ink)" opacity="0.85"/>
+      
+        <rect x="102" y="254" width="188" height="20" rx="7"
+              fill="#cbd5e1"
+              stroke="#cbd5e1" stroke-width="0.8"
+              opacity="0.4"/>
+        <rect x="114" y="261" width="103" height="6" rx="3"
+              fill="#64748b" opacity="0.4"/>
+      
+        <rect x="84" y="282" width="142" height="20" rx="7"
+              fill="#cbd5e1"
+              stroke="#cbd5e1" stroke-width="0.8"
+              opacity="0.4"/>
+        <rect x="96" y="289" width="78" height="6" rx="3"
+              fill="#64748b" opacity="0.4"/>
+      
+        <rect x="344" y="64" width="10" height="232" rx="5" fill="#cbd5e1"/>
+        <rect x="344" y="124" width="10" height="72" rx="5" fill="url(#c-acc)"/>
+        <path d="M378 58 L342 114 L366 114 L350 162 L396 102 L370 102 Z" transform="translate(4, 6)" fill="#92400e" opacity="0.45"/>
+        <path d="M378 58 L342 114 L366 114 L350 162 L396 102 L370 102 Z" fill="url(#c-gold)" stroke="#fef08a" stroke-width="1.5" stroke-linejoin="round"/>
+      
+  </g>
+</svg>
