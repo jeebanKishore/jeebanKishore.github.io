@@ -1,0 +1,33 @@
+{
+  "projectId": "mathart-studio",
+  "title": "📐 How to Use MathArt Studio",
+  "version": 1,
+  "steps": [
+    {
+      "title": "Browse 83 Deterministic Generators 🧭",
+      "description": "Filter by family (Curves, Fibonacci, String & Dot, Mandala & Monogram, Ornament, Tilings, Line Fractals, Self-Similar Tilings, Escape-Time Fractals, Points & Particles, Optical Illusions) or search by name."
+    },
+    {
+      "title": "Tune Parameters, Presets & Seeds 🎛️",
+      "description": "Load curated presets, adjust sliders and toggles, re-roll deterministic seeds, or play animated parameters in real time. Mandala designs support per-ring re-rolling, and Monograms support First · LAST · Middle reordering."
+    },
+    {
+      "title": "Run Cut-Ready Geometry Checks ✂️",
+      "description": "For vector designs, switch to the Export & Cut tab to run vinyl, stencil (paper bridges), or cutout (ink bridges) analysis with thin-ink / thin-gap warnings and optional sticker halos."
+    },
+    {
+      "title": "Export Plotter SVG or 300 DPI PNG 💾",
+      "description": "Download millimeter-accurate SVGs (including contour-extracted SVGs for raster fields), export 300 DPI PNGs, or save your SVG directly to the offline File Vault."
+    }
+  ],
+  "cards": [
+    {
+      "title": "Bit-Exact Determinism 🔒",
+      "description": "Every generator uses IEEE-754 deterministic math (no platform-dependent Math.sin/cos) so identical parameters and seeds produce the exact same bytes and FNV-1a hash across browsers and Rust/WASM."
+    },
+    {
+      "title": "Worker Pool & Rust/WASM Acceleration 🦀",
+      "description": "Vector and raster computations run off the main thread across a Web Worker pool, with heavy escape-time and fractal kernels accelerated by Rust/WebAssembly."
+    }
+  ]
+}
